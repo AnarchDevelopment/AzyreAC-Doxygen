@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['init_0',['init',['../classAzyreAC_1_1CheckLogManager.html#aa318b691160cfd2c848a6e32de3c2e0e',1,'AzyreAC::CheckLogManager']]],
+  ['isavailable_1',['isAvailable',['../classAzyreAC_1_1CheckLogManager.html#a083fc2446142298dd025d0653b5dd7d9',1,'AzyreAC::CheckLogManager']]],
+  ['ischeckactive_2',['isCheckActive',['../classAzyreAC_1_1AzyreAC.html#a533273f68c5c40c1483adbb1185e60f2',1,'AzyreAC::AzyreAC']]],
+  ['ischeckdisabled_3',['isCheckDisabled',['../classAzyreAC_1_1AzyreAC.html#a77df12e5e8fb8cf4f6e86d815099f765',1,'AzyreAC::AzyreAC']]],
+  ['ischeckdisabledinworld_4',['isCheckDisabledInWorld',['../classAzyreAC_1_1ChecksManager.html#a56cf2fbf41e836220ed2af484bc7cf12',1,'AzyreAC::ChecksManager']]],
+  ['ischeckenabled_5',['isCheckEnabled',['../classAzyreAC_1_1ChecksManager.html#a85fe2f0a973e84d281a947bcf9b395f9',1,'AzyreAC::ChecksManager']]],
+  ['isclimbing_6',['isClimbing',['../classAzyreAC_1_1Checks_1_1Movement_1_1GlideCheck.html#a4d66eb95547e51dcf2c10af1aef815eb',1,'AzyreAC::Checks::Movement::GlideCheck']]],
+  ['isenabled_7',['isEnabled',['../classAzyreAC_1_1AlertsManager.html#a95dbc1ad3bda8a5fbbe3b86d498ca211',1,'AzyreAC::AlertsManager']]],
+  ['isexcluded_8',['isExcluded',['../classAzyreAC_1_1ExclusionsManager.html#a4734fbe5928e54c210fa71a7122a4632',1,'AzyreAC::ExclusionsManager']]],
+  ['isexempt_9',['isExempt',['../classAzyreAC_1_1Checks_1_1Check.html#addb7e46dd402ac9af9dd0e1cce3475f5',1,'AzyreAC::Checks::Check']]],
+  ['isflagsenabled_10',['isFlagsEnabled',['../classAzyreAC_1_1AzyreAC.html#a8a0ce88b5240977dd5b1d247089bd501',1,'AzyreAC::AzyreAC']]],
+  ['isgrounded_11',['isGrounded',['../classAzyreAC_1_1Checks_1_1Check.html#a6359fd154e6bee1d3d1960ff5e89c6ac',1,'AzyreAC::Checks::Check']]],
+  ['isinliquid_12',['isInLiquid',['../classAzyreAC_1_1Checks_1_1Check.html#a499d683c88c389331a25f90f77457c8f',1,'AzyreAC::Checks::Check']]],
+  ['isnearsolid_13',['isNearSolid',['../classAzyreAC_1_1Checks_1_1Check.html#a6d253364ef70a3062f0e1711a01e5911',1,'AzyreAC::Checks::Check']]],
+  ['isplayerexempt_14',['isPlayerExempt',['../classAzyreAC_1_1ExclusionsManager.html#a16f83e27fced4c23334e49bac3d5fca7',1,'AzyreAC::ExclusionsManager']]],
+  ['isplayerexempted_15',['isPlayerExempted',['../classAzyreAC_1_1AzyreAC.html#a0492d10e2a90679e0c3f904611ebd950',1,'AzyreAC::AzyreAC']]],
+  ['ispunishmentsenabled_16',['isPunishmentsEnabled',['../classAzyreAC_1_1AzyreAC.html#a6b53e5d139e937d4a70ea0a275989e80',1,'AzyreAC::AzyreAC']]],
+  ['isworldexcluded_17',['isWorldExcluded',['../classAzyreAC_1_1AzyreACListener.html#a38ea82f103cae44ac77fdb97cb704c61',1,'AzyreAC::AzyreACListener']]]
+];
