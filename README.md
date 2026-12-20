@@ -16,7 +16,21 @@ Generate Doxygen documentation for each commit made in `AzyreAnticheat.git`.
 
    doxygen Doxyfile
 
-Generated HTML output will be placed in `build/html/`.
+Generated HTML output will be placed in `build/html/`. This output is committed
+to this repository so it can be published as a website.
+
+## Publishing with GitHub Pages
+
+You do **not** need a `gh-pages` branch. In this repository go to
+**Settings → Pages** and set:
+
+- **Source:** `Deploy from a branch`
+- **Branch:** the branch where docs are pushed (e.g. `main` or `master`)
+- **Folder:** `/build/html`
+
+Alternatively, if you prefer the classic `gh-pages` workflow, create that
+branch and point Pages at it; the workflow can be adjusted to push there
+instead.
 
 ## Configuration notes
 
