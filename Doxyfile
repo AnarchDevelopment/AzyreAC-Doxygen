@@ -1,0 +1,54 @@
+﻿# Doxyfile for AzyreAC
+# Generates API documentation from the AzyreAntiCheat source repository.
+
+PROJECT_NAME           = "AzyreAC"
+PROJECT_BRIEF          = "Anticheat plugin for PocketMine-MP (API 2.0.0)"
+PROJECT_NUMBER         =
+
+# Source repository (AzyreAntiCheat)
+# This Doxygen project is intended to document commits from:
+# https://github.com/AnarchDevelopment/AzyreAnticheat.git
+OUTPUT_DIRECTORY       = build
+CREATE_SUBDIRS         = NO
+OPTIMIZE_OUTPUT_JAVA   = NO
+
+# Input
+INPUT                  = ../src ../README.md ../plugin.yml
+FILE_PATTERNS          = *.php *.md *.yml
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = ../README.md
+
+# Extraction
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+JAVADOC_AUTOBRIEF      = YES
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = NO
+WARN_IF_DOC_ERROR      = YES
+
+# Source browser
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+STRIP_CODE_COMMENTS    = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+# Output formats
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO
+GENERATE_MAN           = NO
+
+# PHP
+EXTENSION_MAPPING      = php=PHP
+
+# Misc
+FULL_PATH_NAMES        = NO
+STRIP_FROM_PATH        = ..
+TAB_SIZE               = 4
+MARKDOWN_SUPPORT       = YES
+AUTOLINK_SUPPORT       = YES
