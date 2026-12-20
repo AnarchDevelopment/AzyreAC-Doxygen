@@ -8,7 +8,7 @@ PROJECT_NUMBER         =
 # Source repository (AzyreAntiCheat)
 # This Doxygen project is intended to document commits from:
 # https://github.com/AnarchDevelopment/AzyreAnticheat.git
-OUTPUT_DIRECTORY       = build
+OUTPUT_DIRECTORY       = docs
 CREATE_SUBDIRS         = NO
 OPTIMIZE_OUTPUT_JAVA   = NO
 
@@ -38,7 +38,7 @@ REFERENCES_RELATION    = YES
 
 # Output formats
 GENERATE_HTML          = YES
-HTML_OUTPUT            = html
+HTML_OUTPUT            = .
 GENERATE_LATEX         = NO
 GENERATE_XML           = NO
 GENERATE_MAN           = NO

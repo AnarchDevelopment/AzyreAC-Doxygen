@@ -16,21 +16,25 @@ Generate Doxygen documentation for each commit made in `AzyreAnticheat.git`.
 
    doxygen Doxyfile
 
-Generated HTML output will be placed in `build/html/`. This output is committed
-to this repository so it can be published as a website.
+Generated HTML output will be placed in `docs/`. This output is committed to
+this repository so GitHub Pages can serve it directly.
 
-## Publishing with GitHub Pages
+## Automatic publishing
 
-You do **not** need a `gh-pages` branch. In this repository go to
-**Settings → Pages** and set:
+The workflow in `AzyreAnticheat.git` (`.github/workflows/doxygen.yml`) runs on
+every push to `main`, generates the docs with this `Doxyfile`, and pushes the
+result to this repository's default branch. GitHub Pages is configured to
+serve the `/docs` folder of that branch, so the site updates automatically.
+
+## GitHub Pages
+
+Pages is enabled with:
 
 - **Source:** `Deploy from a branch`
-- **Branch:** the branch where docs are pushed (e.g. `main` or `master`)
-- **Folder:** `/build/html`
+- **Branch:** `master`
+- **Folder:** `/docs`
 
-Alternatively, if you prefer the classic `gh-pages` workflow, create that
-branch and point Pages at it; the workflow can be adjusted to push there
-instead.
+No `gh-pages` branch is needed.
 
 ## Configuration notes
 
